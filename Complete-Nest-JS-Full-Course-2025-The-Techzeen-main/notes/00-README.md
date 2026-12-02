@@ -58,6 +58,8 @@ You are a beginner in NestJS and backend development, so every file is written a
 
 Go in order the first time through. Each file builds on the one before it. After the first pass, use this folder as a reference and jump straight to the topic you need.
 
+0a. [00a-prerequisites-oop-for-nestjs.md](00a-prerequisites-oop-for-nestjs.md) — OOP prerequisites: classes, objects (`new`), constructors & TypeScript shorthand, encapsulation (`private`, `readonly`), interfaces (`implements`), composition vs inheritance, and polymorphism (why DI exists).
+0b. [00b-prerequisites-typescript-and-async.md](00b-prerequisites-typescript-and-async.md) — TypeScript & Async JS prerequisites: type erasure, generics (`<T>`), enums, decorators (`@...`), `async/await` & Promises, and ES `import` vs `@Module({ imports })`.
 1. [01-introduction-to-nestjs.md](01-introduction-to-nestjs.md) — what NestJS is, why it exists, what problem it solves compared to plain Express.
 2. [02-project-setup-and-structure.md](02-project-setup-and-structure.md) — how this project is put together, `package.json`, `main.ts`, folder layout, npm scripts.
 3. [03-architecture-overview.md](03-architecture-overview.md) — the big picture: client, controller, service, provider, module, decorators, and how a request flows through all of them.
